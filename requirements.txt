@@ -1,0 +1,13 @@
+faster-whisper>=1.0
+sounddevice
+webrtcvad-wheels
+numpy
+# local TTS server (tts_server.py)
+kokoro-onnx
+onnxruntime-gpu
+soundfile
+fastapi
+uvicorn
+# optional, for GPU Whisper on Windows (CUDA 12 runtime DLLs)
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
